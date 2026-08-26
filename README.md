@@ -12,4 +12,4 @@
 - 🧬 Building mini-projects in DNA/RNA sequence analysis using Python.
 - 🤖 Learning Machine Learning fundamentals applied to life science datasets.
 
-📫 **Connect with me:** [LinkedIn]([your-linkedin-url](https://www.linkedin.com/in/brecklyn-rajan-a072083a8/?skipRedirect=true))
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/brecklyn-rajan-a072083a8/?skipRedirect=true)
